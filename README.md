@@ -33,4 +33,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1013-fibonacci-number](https://github.com/IcaroLopes42/leetcode-submissions/tree/master/1013-fibonacci-number) |
+## Array
+|  |
+| ------- |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/IcaroLopes42/leetcode-submissions/tree/master/2410-maximum-matching-of-players-with-trainers) |
+## Two Pointers
+|  |
+| ------- |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/IcaroLopes42/leetcode-submissions/tree/master/2410-maximum-matching-of-players-with-trainers) |
+## Greedy
+|  |
+| ------- |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/IcaroLopes42/leetcode-submissions/tree/master/2410-maximum-matching-of-players-with-trainers) |
+## Sorting
+|  |
+| ------- |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/IcaroLopes42/leetcode-submissions/tree/master/2410-maximum-matching-of-players-with-trainers) |
 <!---LeetCode Topics End-->
